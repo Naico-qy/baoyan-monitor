@@ -5,17 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:保研通知截止日
 X-WR-TIMEZONE:Asia/Shanghai
-BEGIN:VEVENT
-UID:baoyan-0-20261207-64012296@local
-DTSTAMP:20261207T095001Z
-DTSTART;VALUE=DATE:20261207
-SUMMARY:[保研截止] 【博士招生】信息学院（特色化示范性软件学院）2027年博士研究生“申请-考核”选拔办法
-DESCRIPTION:来源: 厦门大学 信息学院（特色化示范性软件学院）\n类型: 其他\n原文: 2026年12月7日\n链接: https://informatics.xmu.edu.cn/info/1072/205641.htm
-URL:https://informatics.xmu.edu.cn/info/1072/205641.htm
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:【博士招生】信息学院（特色化示范性软件学院）2027年博士研究生“申请-考核”选拔办法
-END:VALARM
-END:VEVENT
 END:VCALENDAR
